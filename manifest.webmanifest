@@ -1,0 +1,71 @@
+{
+  "name": "Soil360 — Soil Mechanics Lab & Theory",
+  "short_name": "Soil360",
+  "description": "Soil mechanics lab tests and theory: step-by-step procedures, calculations, graphs, data sheets and practice problems.",
+  "id": "./",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0284c7",
+  "lang": "en",
+  "categories": [
+    "education",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Lab tests",
+      "url": "./#homelab"
+    },
+    {
+      "name": "Atterberg limits",
+      "url": "./#atterberg"
+    },
+    {
+      "name": "Phase relationships",
+      "url": "./#phasesolve"
+    },
+    {
+      "name": "My saved work",
+      "url": "./#saved"
+    }
+  ]
+}
