@@ -1,5 +1,5 @@
 /* Soil360 — Soil Mechanics Lab & Theory service worker. VERSION changes on every release, which makes browsers fetch the update. */
-const VERSION = "1.1.0";
+const VERSION = "1.1.2";
 const CORE = "soil360-core-" + VERSION, RUNTIME = "soil360-runtime";
 const FILES = ["./", "index.html", "manifest.webmanifest", "lib/chart.umd.min.js", "lib/jszip.min.js", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-32.png", "icons/icon-512.png", "icons/icon.svg", "icons/maskable-192.png", "icons/maskable-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CORE).then(c => c.addAll(FILES))); });

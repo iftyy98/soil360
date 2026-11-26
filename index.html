@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Soil360">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<script>window.GEOLAB_STANDALONE = true; window.GEOLAB_VERSION = "1.1.0";</script>
+<script>window.GEOLAB_STANDALONE = true; window.GEOLAB_VERSION = "1.1.2";</script>
 
 <title>Soil360 — Soil mechanics lab &amp; theory toolkit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -534,12 +534,12 @@ body.bn .tabs button,body.bn .btn,body.bn .navgroup,body.bn .navside,body.bn h1,
 @media (max-width:900px){#p-indices .calcgrid{grid-template-columns:1fr}}
 .navside{margin:14px 10px 2px;padding:6px 10px;border-radius:10px;font:800 11.5px/1.2 var(--head);letter-spacing:.06em;text-transform:uppercase;color:#fff}
 .navside.lab{background:linear-gradient(90deg,#0284c7,#38bdf8)}
-.navside.theory{background:linear-gradient(90deg,#7c3aed,#a78bfa)}
+.navside.theory{background:linear-gradient(90deg,#3a8fd6,#7cc2f2)}
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-self:center}
 .door{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;border-radius:18px;color:#fff;text-decoration:none;box-shadow:0 10px 30px rgba(2,132,199,.25);transition:transform .15s}
 .door:hover{transform:translateY(-3px)}
 .door.lab{background:linear-gradient(140deg,#0369a1,#0ea5e9)}
-.door.theory{background:linear-gradient(140deg,#6d28d9,#a78bfa)}
+.door.theory{background:linear-gradient(140deg,#2b7bbf,#5fb0ea)}
 .door .dk{font:800 17px var(--head)}
 .door b{font:800 34px/1 var(--head)}
 .door span:last-child{font-size:12.5px;opacity:.92}
@@ -547,8 +547,8 @@ body.bn .tabs button,body.bn .btn,body.bn .navgroup,body.bn .navside,body.bn h1,
 .sidehead h2{margin:0;font:800 20px var(--head);color:#fff}
 .sidehead p{margin:2px 0 0;font-size:13px;opacity:.92}
 .sidehead.lab{background:linear-gradient(90deg,#0369a1,#38bdf8)}
-.sidehead.theory{background:linear-gradient(90deg,#6d28d9,#a78bfa)}
-.sidehead.tools{background:linear-gradient(90deg,#b45309,#f59e0b)}
+.sidehead.theory{background:linear-gradient(90deg,#2d7fc4,#7cc2f2)}
+.sidehead.tools{background:linear-gradient(90deg,#2a8fa0,#6cc6d1)}
 @media (max-width:900px){.doors{grid-template-columns:1fr 1fr}}
 .svpanel{margin-bottom:14px;border:2px solid var(--accent-3)}
 .svrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
@@ -567,7 +567,7 @@ body.bn .tabs button,body.bn .btn,body.bn .navgroup,body.bn .navside,body.bn h1,
 .prac .prac-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .prac .prac-top h2{margin:0;flex:1}
 .prac .score{font-weight:700;color:var(--out-ink)}
-.prac .ptext{font-size:15.5px;line-height:1.65;background:var(--surface-2);border-left:4px solid #7c3aed;border-radius:10px;padding:12px 14px;margin:10px 0 14px}
+.prac .ptext{font-size:15.5px;line-height:1.65;background:var(--surface-2);border-left:4px solid #3b8fd9;border-radius:10px;padding:12px 14px;margin:10px 0 14px}
 .pmark{font-size:12.5px;margin-top:4px;font-weight:600}
 .pmark.good{color:var(--good)}.pmark.bad{color:var(--bad)}
 input.pans.pok{border-color:var(--good)!important;background:var(--good-bg)!important}
@@ -6317,18 +6317,18 @@ function skTx(){
 /* ---------------- navigation: lab / theory / tools ---------------- */
 const CATS2 = [
   {side: "lab", n: "Identification & classification", c: "#0ea5e9", items: [["fieldid", "Field identification", "Visual-manual description and group symbol"], ["moisture", "Water content", "Oven-drying method, multiple trials"], ["gravity", "Specific gravity", "Pycnometer method, corrected to 20 °C"], ["atterberg", "Atterberg limits", "Casagrande cup or fall cone, PI, plasticity chart"], ["sieve", "Grain size analysis", "Sieve + hydrometer, D10/D30/D60, Cu, Cc"], ["classify", "Soil classification", "USCS and AASHTO"]]},
-  {side: "lab", n: "Density & compaction", c: "#6366f1", items: [["compaction", "Compaction (Proctor)", "MDD, OMC, zero-air-voids line"], ["sandcone", "Sand cone & relative density", "Field density, relative compaction, Dr"]]},
-  {side: "lab", n: "Permeability", c: "#0d9488", items: [["chead", "Constant head", "k for sands, Darcy check"], ["fhead", "Falling head", "k for silts and clays"]]},
-  {side: "lab", n: "Strength", c: "#f97316", items: [["uc", "Unconfined compression (UC)", "qu, su, E50, sensitivity"], ["uu", "UU triaxial", "Mohr circles, cu"], ["triax", "Triaxial CU / CD", "Total and effective c, φ"], ["ds", "Direct shear", "c and φ from the envelope"]]},
-  {side: "lab", n: "Compressibility", c: "#8b5cf6", items: [["consol", "Consolidation test", "e–log σ′, Cc, Cr, σ′p, cv"]]},
-  {side: "lab", n: "Chemical", c: "#059669", items: [["organic", "Organic content", "Loss on ignition"], ["ph", "pH", "Aggressiveness to concrete and steel"]]},
-  {side: "theory", n: "Soil properties", c: "#0284c7", items: [["phasesolve", "Phase relationships", "Any three parameters or a textbook problem"], ["indices", "Soil indices", "Activity, LI, sensitivity, Dr on scales"]]},
-  {side: "theory", n: "Stresses in soil", c: "#0891b2", items: [["insitu", "In-situ stresses", "σ, u, σ′ and K₀ with depth"], ["loads", "Stress under loads", "Point, line, strip, circle, rectangle"]]},
-  {side: "theory", n: "Shear strength", c: "#ea580c", items: [["shear", "Mohr circle & failure", "Stress on any plane, pole, FS"]]},
-  {side: "theory", n: "Water flow", c: "#0d9488", items: [["seepage", "Seepage analysis", "Flow nets, uplift, piping, quick condition"]]},
-  {side: "theory", n: "Settlement", c: "#7c3aed", items: [["settle", "Consolidation settlement", "Profile, primary settlement and time"]]},
-  {side: "theory", n: "Earth pressure", c: "#e11d48", items: [["lateral", "Lateral earth pressure", "Rankine, Coulomb, at rest"]]},
-  {side: "tools", n: "Tools", c: "#d97706", items: [["saved", "My saved work", "Saved samples, backup and restore"], ["library", "Standards library", "All ASTM references"]]}
+  {side: "lab", n: "Density & compaction", c: "#3b8fd9", items: [["compaction", "Compaction (Proctor)", "MDD, OMC, zero-air-voids line"], ["sandcone", "Sand cone & relative density", "Field density, relative compaction, Dr"]]},
+  {side: "lab", n: "Permeability", c: "#14a3b8", items: [["chead", "Constant head", "k for sands, Darcy check"], ["fhead", "Falling head", "k for silts and clays"]]},
+  {side: "lab", n: "Strength", c: "#2e86c1", items: [["uc", "Unconfined compression (UC)", "qu, su, E50, sensitivity"], ["uu", "UU triaxial", "Mohr circles, cu"], ["triax", "Triaxial CU / CD", "Total and effective c, φ"], ["ds", "Direct shear", "c and φ from the envelope"]]},
+  {side: "lab", n: "Compressibility", c: "#4a90d9", items: [["consol", "Consolidation test", "e–log σ′, Cc, Cr, σ′p, cv"]]},
+  {side: "lab", n: "Chemical", c: "#20a39e", items: [["organic", "Organic content", "Loss on ignition"], ["ph", "pH", "Aggressiveness to concrete and steel"]]},
+  {side: "theory", n: "Soil properties", c: "#0ea5e9", items: [["phasesolve", "Phase relationships", "Any three parameters or a textbook problem"], ["indices", "Soil indices", "Activity, LI, sensitivity, Dr on scales"]]},
+  {side: "theory", n: "Stresses in soil", c: "#14a3b8", items: [["insitu", "In-situ stresses", "σ, u, σ′ and K₀ with depth"], ["loads", "Stress under loads", "Point, line, strip, circle, rectangle"]]},
+  {side: "theory", n: "Shear strength", c: "#2e86c1", items: [["shear", "Mohr circle & failure", "Stress on any plane, pole, FS"]]},
+  {side: "theory", n: "Water flow", c: "#20a39e", items: [["seepage", "Seepage analysis", "Flow nets, uplift, piping, quick condition"]]},
+  {side: "theory", n: "Settlement", c: "#4a90d9", items: [["settle", "Consolidation settlement", "Profile, primary settlement and time"]]},
+  {side: "theory", n: "Earth pressure", c: "#3b8fd9", items: [["lateral", "Lateral earth pressure", "Rankine, Coulomb, at rest"]]},
+  {side: "tools", n: "Tools", c: "#2a8fa0", items: [["saved", "My saved work", "Saved samples, backup and restore"], ["library", "Standards library", "All ASTM references"]]}
 ];
 CATS.length = 0; CATS2.forEach(c => CATS.push(c));
 Object.keys(PAGEINFO).forEach(k => { if (k !== "home") delete PAGEINFO[k]; });
